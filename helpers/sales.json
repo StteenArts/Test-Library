@@ -1,0 +1,51 @@
+{
+    "Juanse": {
+        "client": "Juanse",
+        "product": "El principe",
+        "quantity": 250,
+        "date": "2025-11-26T18:10:30.831247",
+        "discount": 200
+    },
+    "Juansebastian": {
+        "client": "Juansebastian",
+        "product": "El principe",
+        "quantity": 250,
+        "date": "2025-11-26T18:17:12.728257",
+        "discount": "N/A"
+    },
+    "Kike": {
+        "client": "Kike",
+        "product": "El principe",
+        "quantity": 200,
+        "date": "2025-11-26T19:31:39.039864",
+        "discount": "N/A"
+    },
+    "kike": {
+        "client": "kike",
+        "product": "Mil anos de soledad",
+        "quantity": 30,
+        "date": "2025-11-26T19:41:22.652238",
+        "discount": "N/A"
+    },
+    "Miguel Angel": {
+        "client": "Miguel Angel",
+        "product": "El principe",
+        "quantity": 20,
+        "date": "2025-11-26T20:01:37.140611",
+        "discount": 30
+    },
+    "Andres Guerra": {
+        "client": "Andres Guerra",
+        "product": "Meditaciones",
+        "quantity": 20,
+        "date": "2025-11-26T20:03:13.556066",
+        "discount": "N/A"
+    },
+    "Juan david": {
+        "client": "Juan david",
+        "product": "Meditaciones",
+        "quantity": 20,
+        "date": "2025-11-27T17:31:08.513402",
+        "discount": 50
+    }
+}

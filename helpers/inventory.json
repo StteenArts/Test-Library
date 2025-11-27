@@ -1,0 +1,37 @@
+{
+    "Marco Aurelio": {
+        "title": "Marco Aurelio",
+        "author": "Marco Aurelio",
+        "category": "Filosofia",
+        "price": 30000.0,
+        "stock": 5000
+    },
+    "Meditaciones": {
+        "title": "Meditaciones",
+        "author": "Marco Aurelio",
+        "category": "Filosofia",
+        "price": 50000.0,
+        "stock": 980
+    },
+    "El principe": {
+        "title": "El principe",
+        "author": "Maquiavelo",
+        "category": "Filosofia Oscura",
+        "price": 50000.0,
+        "stock": 1000
+    },
+    "Mil anos de soledad": {
+        "title": "El principe",
+        "author": "Gabriel garcia marquez",
+        "category": "Fantasia",
+        "price": 30000.0,
+        "stock": 4500
+    },
+    "Don quijote": {
+        "title": "Don quijote",
+        "author": "Miguel de cervantes",
+        "category": "Historia, Aventura",
+        "price": 8500.0,
+        "stock": 50
+    }
+}
